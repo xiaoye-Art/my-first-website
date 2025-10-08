@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>移动端适配解决方案实验室</title>
+
+    <style>
+        /* 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* 导航栏 */
+.navbar {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background: #34495e;
+}
+
+/* 主要内容区域 */
+.main-content {
+    max-width: 1200px;
+    margin: 80px auto 20px;
+    padding: 0 20px;
+}
+    </style>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>移动端适配实验室</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="pages/1px-border.html">1像素边框</a></li>
+                <li><a href="pages/image-adaptation.html">图片自适应</a></li>
+                <li><a href="pages/rem-vw-layout.html">REM/VW布局</a></li>
+                <li><a href="pages/orientation.html">横竖屏适配</a></li>
+                <li><a href="pages/demo-case.html">综合案例</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="hero">
+            <h2>移动端适配问题解决方案研究</h2>
+            <p>本网站展示了对移动端开发中常见适配问题的研究与解决方案</p>
+        </section>
+
+        <section class="lab-list">
+            <div class="lab-card">
+                <h3>1像素边框问题</h3>
+                <p>解决Retina屏下CSS 1px显示过粗的问题</p>
+                <a href="pages/1px-border.html">进入实验室</a>
+            </div>
+            <!-- 其他实验室卡片... -->
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
